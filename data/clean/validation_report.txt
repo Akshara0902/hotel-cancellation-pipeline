@@ -1,0 +1,17 @@
+VALIDATION REPORT
+==================================================
+File: data/clean/hotel_clean.csv
+Rows: 87229 | Columns: 31
+
+[PASS] All expected columns are present
+[PASS] No missing values anywhere
+[PASS] is_canceled contains only 0 or 1
+[PASS] lead_time is never negative
+[PASS] Price (adr) is never negative
+[PASS] Every booking has at least 1 guest
+[PASS] Hotel is only City Hotel or Resort Hotel
+[PASS] All arrival dates are valid dates
+[WARN] No duplicate rows
+[WARN] Every booking stays at least 1 night
+
+RESULT: ALL CRITICAL CHECKS PASSED
