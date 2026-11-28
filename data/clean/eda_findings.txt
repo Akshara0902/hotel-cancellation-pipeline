@@ -1,0 +1,8 @@
+Overall cancellation rate: 27.5%
+Highest cancellation month: Aug (32.2%)
+Lowest cancellation month: Nov (21.2%)
+Cancellation rate for bookings made 0-7 days ahead: 8.4%
+Cancellation rate for bookings made 365+ days ahead: 40.8%
+Top-10 country with highest cancellation rate: BRA (36.5%)
+Deposit type with highest cancellation rate: Non Refund (94.7%)
+City Hotel cancellation rate: 30.1% | Resort Hotel: 23.5%
