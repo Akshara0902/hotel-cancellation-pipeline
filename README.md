@@ -1,6 +1,6 @@
 # Hotel Booking Cancellation Pipeline
 
-An AI-ready data engineering and visualization workflow that predicts whether a hotel booking will be cancelled.
+A data engineering and visualization workflow that predicts whether a hotel booking will be cancelled.
 
 ## Problem
 Hotels lose revenue when guests cancel late. This project takes raw booking data, cleans and validates it, explores it, builds ML-ready features and a reusable preprocessing pipeline, tracks model experiments, and shows the insights in an interactive dashboard.
